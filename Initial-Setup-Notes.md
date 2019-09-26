@@ -1,4 +1,5 @@
 1. Setup Python Environment
+
   a. requirements.txt -> repo
 
   b. py version -> readme
